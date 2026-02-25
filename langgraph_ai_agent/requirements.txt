@@ -1,0 +1,7 @@
+langgraph==1.0.5
+langchain-openai==1.1.7
+langchain-core==1.2.7
+python-dotenv==1.2.1
+pdf2image==1.17.0
+pillow==12.1.1
+openai==2.15.0
